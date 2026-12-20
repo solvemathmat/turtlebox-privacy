@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TurtleBox Privacy Policy</title>
+<style>
+ body{font:16px/1.6 system-ui,-apple-system,"Segoe UI",Arial,sans-serif;color:#0f2e2b;background:#f4f8f6;margin:0}
+ main{max-width:760px;margin:0 auto;padding:32px 20px 64px}
+ h1{font-size:28px;margin:0 0 4px} h2{font-size:18px;margin:28px 0 6px}
+ .muted{color:#3d5a55} li{margin:4px 0} code{background:#e3f1ea;padding:1px 5px;border-radius:4px}
+ table{border-collapse:collapse;width:100%;font-size:15px} th,td{border-top:1px solid #cfe0d8;padding:8px;text-align:left;vertical-align:top}
+</style>
+</head>
+<body>
+<main>
+<h1>TurtleBox Privacy Policy</h1>
+<p class="muted">Effective date: 20 December 2026 &middot; Applies to the TurtleBox Chrome extension, version 0.1.0 and later</p>
+
+<p>TurtleBox helps you hide sensitive information on web pages and create screenshots with permanently covered areas. It is designed so that your information stays on your device. This policy explains what that means in practice.</p>
+
+<h2>1. Summary</h2>
+<ul>
+<li>TurtleBox does <strong>not</strong> collect, transmit, sell or share personal data, browsing history, page content or screenshots.</li>
+<li>TurtleBox makes <strong>no network requests</strong> and loads <strong>no remote code</strong>, fonts, analytics, advertising or tracking scripts.</li>
+<li>There is no account, registration, subscription or payment.</li>
+</ul>
+
+<h2>2. How TurtleBox processes web pages</h2>
+<p>When protection is on for a tab, TurtleBox reads the text and form fields of that page inside your browser to find sensitive patterns (such as email addresses, phone numbers, card numbers, API keys and tokens, password fields) and your own keywords, and visually covers them. This happens entirely on your device. The sensitive values found are held only in the page's memory while the page is open. They are not saved, logged or sent anywhere.</p>
+
+<h2>3. What TurtleBox stores on your device</h2>
+<p>TurtleBox uses Chrome's local extension storage (<code>chrome.storage.local</code>) to keep:</p>
+<ul>
+<li>Your settings (for example which detection categories are on, blur strength, colour, screenshot format).</li>
+<li>Your keyword list (words or phrases you asked TurtleBox to protect).</li>
+<li>Per-site rules: the website's host name; whether you chose &ldquo;Always protect&rdquo; or &ldquo;Exclude&rdquo;; and, for blurs you made by hand, a structural description of the blurred element (its position in the page structure and stable attributes) or the position and size of an area you drew. TurtleBox does not store the text inside those elements or a hash of it.</li>
+</ul>
+<p>This data is not synchronised to your Google account (TurtleBox does not use <code>chrome.storage.sync</code>) and is not sent to us. You can erase it at any time from Settings &rarr; General &rarr; Reset all settings, and removing the extension deletes it as well. Your keyword list can itself be sensitive (for example a client name); exported keyword files are saved where you choose and are your responsibility.</p>
+
+<h2>4. Screenshots</h2>
+<p>When you click Screenshot, Chrome gives TurtleBox an image of the visible part of the current tab. TurtleBox holds it in memory for a short time (up to five minutes, or until the preview page opens it) so the preview can load, paints protected areas over in the image, and shows you a preview. The image is saved to your computer or copied to your clipboard only if you click Download or Copy. Screenshots are never uploaded.</p>
+
+<h2>5. Permissions</h2>
+<table>
+<tr><th>Permission</th><th>Why TurtleBox needs it</th></tr>
+<tr><td><code>activeTab</code></td><td>To work on, and capture a screenshot of, only the tab where you use TurtleBox.</td></tr>
+<tr><td><code>scripting</code></td><td>To start TurtleBox on that tab, or on sites where you chose &ldquo;Always protect&rdquo;.</td></tr>
+<tr><td><code>storage</code></td><td>To save your settings, keywords and site rules on your device.</td></tr>
+<tr><td><code>contextMenus</code></td><td>To add right-click shortcuts such as &ldquo;blur selected text&rdquo;.</td></tr>
+<tr><td>Optional site access</td><td>Requested only when you turn on &ldquo;Always protect this site&rdquo;, for that site only. You can remove it in Settings &rarr; Privacy &amp; permissions.</td></tr>
+</table>
+
+<h2>6. Data sharing and sale</h2>
+<p>We do not sell or transfer user data to third parties, do not use or transfer it for purposes unrelated to TurtleBox's single purpose, and do not use or transfer it to determine creditworthiness or for lending. Because TurtleBox does not receive your data at all, there is nothing to share.</p>
+
+<h2>7. Limits of protection</h2>
+<p>TurtleBox is a visual aid. Blur and Hide change how a page looks but do not remove text from the page. Screenshots made with TurtleBox have the covered areas permanently painted over. TurtleBox cannot protect other tabs or windows, the browser tab strip, desktop applications, Chrome's built-in PDF viewer, or content it cannot reach, and its automatic detection is pattern-based and not perfect. Please check your screen before you share it.</p>
+
+<h2>8. Children</h2>
+<p>TurtleBox is not directed at children and does not knowingly collect information from anyone.</p>
+
+<h2>9. Changes to this policy</h2>
+<p>If TurtleBox's data practices change, this policy will be updated before the change takes effect, and the effective date above will change.</p>
+
+<h2>10. Contact</h2>
+<p>Solve Math Mat &middot; solvemathmat.back@gmail.com</p>
+</main>
+</body>
+</html>
